@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "id": "backup",
+      "done": true
+    },
+    {
+      "id": "restore",
+      "done": true
+    },
+    {
+      "id": "readback",
+      "done": true
+    }
+  ]
+}
